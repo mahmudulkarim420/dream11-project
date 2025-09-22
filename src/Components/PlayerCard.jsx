@@ -52,6 +52,7 @@ const PlayerCard = ({ player, availableBalance, setAvailableBalance,purchasedPla
               setSelected(true);
               setAvailableBalance(availableBalance - parseInt(player.price));
               setPurchasedPlayers([...purchasedPlayers,player])
+              toast('Player Successfully purchased!!')
             }}
             className="btn btn-outline">
             {selected ? 'Selected' : 'Choose Player'}

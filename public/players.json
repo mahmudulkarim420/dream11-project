@@ -1,0 +1,134 @@
+[
+  {
+    "id": 1,
+    "player_image": "https://i.ibb.co.com/6RPFvmSd/MV5-BMWZi-Yj-Ex-NTgt-Mz-Mx-YS00-OWNk-LWI1-YWIt-OTQ1-Mz-M1-OWVl-MDY5-Xk-Ey-Xk-Fqc-Gc.webp",
+    "player_name": "Shakib Al Hasan",
+    "player_country": "Bangladesh",
+    "player_role": "All-Rounder",
+    "rating": 9.2,
+    "batting_style": "Left-hand Bat",
+    "bowling_style": "Slow Left-arm Orthodox",
+    "price": "120000 USD"
+  },
+  {
+    "id": 2,
+    "player_image": "https://i.ibb.co.com/fYx1bGfR/Tamim-Iqbal-1-1024x576.webp",
+    "player_name": "Tamim Iqbal",
+    "player_country": "Bangladesh",
+    "player_role": "Batsman",
+    "rating": 8.8,
+    "batting_style": "Left-hand Bat",
+    "bowling_style": "Right-arm Offbreak",
+    "price": "95000 USD"
+  },
+  {
+    "id": 3,
+    "player_image": "https://i.ibb.co.com/tTWKCtWM/bangladeshs-mustafizur-rahman-celebrates-sri-lankas-chamara-kapugedera-is-dismissed-during-the.webp",
+    "player_name": "Mustafizur Rahman",
+    "player_country": "Bangladesh",
+    "player_role": "Bowler",
+    "rating": 8.9,
+    "batting_style": "Left-hand Bat",
+    "bowling_style": "Left-arm Fast-Medium",
+    "price": "100000 USD"
+  },
+  {
+    "id": 4,
+    "player_image": "https://i.ibb.co.com/8g8zWDCG/Mahmudullah-2-1024x576.webp",
+    "player_name": "Mahmudullah Riyad",
+    "player_country": "Bangladesh",
+    "player_role": "All-Rounder",
+    "rating": 8.4,
+    "batting_style": "Right-hand Bat",
+    "bowling_style": "Right-arm Offbreak",
+    "price": "80000 USD"
+  },
+  {
+    "id": 5,
+    "player_image": "https://i.ibb.co.com/mn1cBsW/liton-das-of-bangladesh-bats-during-the-bangladesh-and-sri-lanka-warm-up-match-prior-to-the.webp",
+    "player_name": "Liton Das",
+    "player_country": "Bangladesh",
+    "player_role": "Wicketkeeper-Batsman",
+    "rating": 8.5,
+    "batting_style": "Right-hand Bat",
+    "bowling_style": "N/A",
+    "price": "90000 USD"
+  },
+  {
+    "id": 6,
+    "player_image": "https://i.ibb.co.com/wtKD9Qv/chennai-india-andre-russell-of-kolkata-knight-riders-celebrates-the-wicket-of-aiden-markram.webp",
+    "player_name": "Andre Russell",
+    "player_country": "West Indies",
+    "player_role": "All-Rounder",
+    "rating": 9.1,
+    "batting_style": "Right-hand Bat",
+    "bowling_style": "Right-arm Fast",
+    "price": "150000 USD"
+  },
+  {
+    "id": 7,
+    "player_image": "https://i.ibb.co.com/GfdJFrsp/bridgetown-barbados-england-coach-kieron-pollard-during-a-net-session-as-part-of-the-icc-mens.webp",
+    "player_name": "Kieron Pollard",
+    "player_country": "West Indies",
+    "player_role": "All-Rounder",
+    "rating": 9.0,
+    "batting_style": "Right-hand Bat",
+    "bowling_style": "Right-arm Medium",
+    "price": "145000 USD"
+  },
+  {
+    "id": 8,
+    "player_image": "https://i.ibb.co.com/D3pkHCJ/Whats-App-Image-2022-07-27-at-4-46-08-PM-1-1024x576.webp",
+    "player_name": "David Miller",
+    "player_country": "South Africa",
+    "player_role": "Batsman",
+    "rating": 8.7,
+    "batting_style": "Left-hand Bat",
+    "bowling_style": "Right-arm Offbreak",
+    "price": "110000 USD"
+  },
+  {
+    "id": 9,
+    "player_image": "https://i.ibb.co.com/wFJyLhwF/afghanistans-rashid-khan-celebrates-after-taking-the-wicket-of-sri-lankas-dhananjaya-de-silva.webp",
+    "player_name": "Rashid Khan",
+    "player_country": "Afghanistan",
+    "player_role": "Bowler",
+    "rating": 9.3,
+    "batting_style": "Right-hand Bat",
+    "bowling_style": "Right-arm Legbreak",
+    "price": "155000 USD"
+  },
+  {
+    "id": 10,
+    "player_image": "https://i.ibb.co.com/XrBb8WSw/kolkata-india-shaheen-afridi-of-pakistan-celebrates-the-wicket-of-najmul-hossain-shanto-of.webp",
+    "player_name": "Shaheen Afridi",
+    "player_country": "Pakistan",
+    "player_role": "Bowler",
+    "rating": 9.0,
+    "batting_style": "Left-hand Bat",
+    "bowling_style": "Left-arm Fast",
+    "price": "140000 USD"
+  },
+  {
+    "id": 11,
+    "player_image": "https://i.ibb.co.com/bZTSdDn/2abb8623-43211029-jpg-optimal.webp",
+    "player_name": "Faf du Plessis",
+    "player_country": "South Africa",
+    "player_role": "Batsman",
+    "rating": 8.9,
+    "batting_style": "Right-hand Bat",
+    "bowling_style": "Right-arm Legbreak",
+    "price": "130000 USD"
+  },
+  {
+    "id": 12,
+    "player_image": "https://i.ibb.co.com/67GpPCv1/sydney-australia-australian-captain-steve-smith-looks-on-during-day-four-of-the-third-test.webp",
+    "player_name": "Steve Smith",
+    "player_country": "Australia",
+    "player_role": "Batsman",
+    "rating": 9.4,
+    "batting_style": "Right-hand Bat",
+    "bowling_style": "Right-arm Legbreak",
+    "price": "160000 USD"
+  }
+]

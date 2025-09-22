@@ -25,24 +25,34 @@ function App() {
     <>
       <NavBar availableBalance={availableBalance}></NavBar>
 
-      <div className="max-w-[1200px] mx-auto flex justify-between items-center mb-4">
-        <h1 className="font-bold">{toggle === true ? "Available Players" : `Selected Player (${purchasedPlayers.length}/6)`}</h1>
+      <div className="max-w-[1200px] mx-auto flex flex-col sm:flex-row justify-between items-center mb-4 gap-4 sm:gap-0 px-4">
+  {/* Title */}
+  <h1 className="font-bold text-lg sm:text-xl text-center sm:text-left">
+    {toggle === true
+      ? "Available Players"
+      : `Selected Player (${purchasedPlayers.length}/6)`}
+  </h1>
 
-        <div>
-          <button
-            onClick={() => setToggle(true)}
-            className={`p-4 border-r-0 border-1 border-gray-400 rounded-l-xl ${toggle === true ? "bg-[#E7FE29]" : ""} text-black font-bold`}
-          >
-            Available
-          </button>
-          <button
-            onClick={() => setToggle(false)}
-            className={`p-4 border-l-0 border-1 border-gray-400 rounded-r-xl font-light ${toggle === false ? "bg-[#E7FE29] text-black" : ""}`}
-          >
-            Selected <span>({purchasedPlayers.length})</span>
-          </button>
-        </div>
-      </div>
+  
+  <div className="flex">
+    <button
+      onClick={() => setToggle(true)}
+      className={`px-4 py-2 border border-r-0 border-gray-400 rounded-l-xl text-sm sm:text-base font-bold ${
+        toggle === true ? "bg-[#E7FE29]" : "bg-white"
+      } text-black`}
+    >
+      Available
+    </button>
+    <button
+      onClick={() => setToggle(false)}
+      className={`px-4 py-2 border border-l-0 border-gray-400 rounded-r-xl text-sm sm:text-base ${
+        toggle === false ? "bg-[#E7FE29] text-black font-bold" : "bg-white text-black font-light"
+      }`}
+    >
+      Selected <span>({purchasedPlayers.length})</span>
+    </button>
+  </div>
+</div>
 
       {toggle === true ? (
         <Suspense

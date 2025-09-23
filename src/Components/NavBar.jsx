@@ -4,7 +4,7 @@ import currency from '../assets/Currency.png'
 const NavBar = ({availableBalance}) => {
   return (
       <div className="navbar max-w-[1200px] mx-auto px-4 py-2 flex justify-between items-center">
-  {/* Logo */}
+  
   <div className="flex-1">
     <a className="text-xl flex items-center">
       <img
@@ -15,7 +15,7 @@ const NavBar = ({availableBalance}) => {
     </a>
   </div>
 
-  {/* Balance */}
+  
   <div className="flex items-center text-sm sm:text-base font-semibold">
     <span className="mr-1">{availableBalance}</span>
     <span className="mr-1">Coin</span>

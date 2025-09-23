@@ -6,7 +6,7 @@ const Footer = () => {
     <div className="bg-[#0A0E2C] text-white mt-40">
      
       <div className="max-w-[1200px] mx-auto px-4">
-        <div className="bg-gradient-to-r from-pink-100 via-yellow-50 to-blue-100 rounded-xl shadow-lg py-20 text-center -translate-y-16">
+        <div className="bg-gradient-to-r from-pink-100 via-yellow-50 to-blue-100 rounded-xl shadow-lg py-20 text-center -translate-y-30">
           <h2 className="text-2xl sm:text-3xl font-bold mb-2 text-black">
             Subscribe to our Newsletter
           </h2>

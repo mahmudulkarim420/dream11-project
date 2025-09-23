@@ -5,6 +5,7 @@ import NavBar from './Components/NavBar';
 import SelectedPlayers from './Components/SelectedPlayers';
 import { ToastContainer } from 'react-toastify';
 import Banner from './Components/Banner';
+import Footer from './Components/Footer';
 
 const playersPromise = async () => {
   const res = await fetch('/players.json');
@@ -68,6 +69,7 @@ function App() {
       ) : (
         <SelectedPlayers purchasedPlayers={purchasedPlayers} removePlayer={removePlayer}></SelectedPlayers>
       )};
+      <Footer></Footer>
       <ToastContainer></ToastContainer>
     </>
   );

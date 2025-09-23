@@ -4,6 +4,7 @@ import AvailablePlayers from './Components/AvailablePlayers';
 import NavBar from './Components/NavBar';
 import SelectedPlayers from './Components/SelectedPlayers';
 import { ToastContainer } from 'react-toastify';
+import Banner from './Components/Banner';
 
 const playersPromise = async () => {
   const res = await fetch('/players.json');
@@ -24,8 +25,8 @@ function App() {
   return (
     <>
       <NavBar availableBalance={availableBalance}></NavBar>
-
-      <div className="max-w-[1200px] mx-auto flex flex-col sm:flex-row justify-between items-center mb-4 gap-4 sm:gap-0 px-4">
+      <Banner></Banner>
+      <div className="max-w-[1200px] mx-auto flex flex-col sm:flex-row justify-between items-center mb-4 gap-4 sm:gap-0 px-4 mt-5">
   {/* Title */}
   <h1 className="font-bold text-lg sm:text-xl text-center sm:text-left">
     {toggle === true
